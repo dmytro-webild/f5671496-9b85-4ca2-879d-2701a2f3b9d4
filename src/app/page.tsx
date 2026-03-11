@@ -82,7 +82,7 @@ export default function LandingPage() {
           tagIcon={User}
           tagAnimation="slide-up"
           title="Passionate About Creating Digital Excellence"
-          description="With 8+ years of experience in digital design and development, I specialize in creating intuitive user experiences and building brands that resonate. I combine strategic thinking with creative execution to deliver solutions that drive real business results."
+          description="With 8+ years of experience in digital design and development, I specialize in creating intuitive user experiences and building brands that resonate. I combine strategic thinking with creative execution to deliver solutions that drive real business results. My expertise spans Figma for UI/UX design, React and modern JavaScript frameworks for web development, Webflow for rapid prototyping and CMS-based sites, alongside proficiency in HTML/CSS, design systems, and brand strategy. I've successfully guided clients through complete digital transformations, from concept to launch, ensuring every solution balances aesthetics with functionality."
           metrics={[
             { value: "50+", title: "Projects Completed" },
             { value: "100%", title: "Client Satisfaction" }
