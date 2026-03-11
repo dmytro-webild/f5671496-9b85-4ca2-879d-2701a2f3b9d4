@@ -69,7 +69,7 @@ export default function LandingPage() {
           ]}
           testimonialRotationInterval={5000}
           buttons={[
-            { text: "View My Work", href: "features" },
+            { text: "Explore Projects", href: "features" },
             { text: "Get In Touch", href: "contact" }
           ]}
           buttonAnimation="slide-up"
