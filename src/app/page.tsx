@@ -26,7 +26,7 @@ export default function LandingPage() {
     >
       <div id="nav" data-section="nav">
         <NavbarStyleApple
-          brandName="Portfolio"
+          brandName="Richie "
           navItems={[
             { name: "Home", id: "hero" },
             { name: "About", id: "about" },
@@ -38,9 +38,9 @@ export default function LandingPage() {
 
       <div id="hero" data-section="hero">
         <HeroSplitTestimonial
-          title="Creative Designer & Developer"
+          title="Alifiandra Zhafransyah Irfan "
           description="Crafting beautiful, functional digital experiences that make an impact. Specialized in web design, UI/UX, and digital strategy."
-          tag="Welcome to my portfolio"
+          tag="Hi, Im "
           tagIcon={Sparkles}
           tagAnimation="slide-up"
           background={{ variant: "glowing-orb" }}
